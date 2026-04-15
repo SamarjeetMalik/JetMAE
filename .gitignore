@@ -1,0 +1,12 @@
+*.pt
+*.npz
+*.npy
+*.pdf
+outputs/*.csv
+outputs/shap/
+outputs/pysr_*/
+data/QG_jets*.npz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
