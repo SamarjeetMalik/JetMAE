@@ -1,5 +1,7 @@
 # MAE-Pretrained Transformer for Quark/Gluon Jet Tagging
 
+https://datascience.stanford.edu/events/center-decoding-universe/c4du-annual-conference/2026-conference-physics-and-ai-pai26
+
 Code for the PAI26 submission:  
 **"Observable-Space Masked Autoencoder Pre-training for Quark/Gluon Jet Tagging"**
 
